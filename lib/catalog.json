@@ -9598,5 +9598,66 @@
         "stock": 10
       }
     ]
+  },
+  {
+    "id": "football-world-cup-keychain",
+    "slug": "football-world-cup-keychain",
+    "name": "Football & World Cup Keychain",
+    "gender": "unisex",
+    "category": "accessories",
+    "price": 120,
+    "stock": 0,
+    "published": true,
+    "sort": 24,
+    "sizeLabel": "Design",
+    "description": "A miniature multicolour football on a keyring. Choose the football on its own, add a gold-coloured World Cup trophy charm, or pick the trophy set with a black or red wrist strap.",
+    "images": [
+      {
+        "src": "/products/keychain-football.webp",
+        "thumb": "/products/keychain-football.webp"
+      },
+      {
+        "src": "/products/keychain-trophy.webp",
+        "thumb": "/products/keychain-trophy.webp"
+      },
+      {
+        "src": "/products/keychain-black-strap.webp",
+        "thumb": "/products/keychain-black-strap.webp"
+      },
+      {
+        "src": "/products/keychain-red-strap.webp",
+        "thumb": "/products/keychain-red-strap.webp"
+      }
+    ],
+    "variations": [
+      {
+        "id": "football",
+        "label": "Football only",
+        "price": 120,
+        "stock": 10,
+        "imageIndex": 0
+      },
+      {
+        "id": "trophy",
+        "label": "Football + World Cup trophy",
+        "price": 180,
+        "stock": 10,
+        "imageIndex": 1
+      },
+      {
+        "id": "black-strap",
+        "label": "Football + trophy + black strap",
+        "price": 210,
+        "stock": 10,
+        "imageIndex": 2
+      },
+      {
+        "id": "red-strap",
+        "label": "Football + trophy + red strap",
+        "price": 210,
+        "stock": 10,
+        "imageIndex": 3
+      }
+    ]
   }
 ]

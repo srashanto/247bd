@@ -120,7 +120,8 @@ export default function ProductView({ slug, initial }: { slug: string; initial?:
   const sizes = twoStep ? Array.from(new Set(product.variations.filter((x) => x.color === color).map((x) => x.size!))) : [];
   // Every photo is in the gallery; the chosen colour's photos come first.
   const allImgs = product.images ?? [];
-  const firstIdx = colorInfo?.images ?? [];
+  const designImage = v?.imageIndex;
+  const firstIdx = designImage != null && allImgs[designImage] ? [designImage] : colorInfo?.images ?? [];
   const order = [...firstIdx, ...allImgs.map((_, n) => n).filter((n) => !firstIdx.includes(n))];
   const galleryImgs = order.map((n) => allImgs[n]).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const detailImgs = (product.details ?? []).map((n) => product.images?.[n]).filter((x): x is NonNullable<typeof x> => Boolean(x));
@@ -161,7 +162,7 @@ export default function ProductView({ slug, initial }: { slug: string; initial?:
 
       <div className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-6 sm:mt-5 md:grid-cols-2 md:gap-8 lg:gap-14">
         <div className="md:sticky md:top-28 md:self-start">
-          <Gallery key={color ?? "all"} product={product} imgs={galleryImgs} />
+          <Gallery key={designImage ?? color ?? "all"} product={product} imgs={galleryImgs} />
         </div>
 
         <div>
@@ -271,7 +272,7 @@ export default function ProductView({ slug, initial }: { slug: string; initial?:
 
           {!twoStep && hasVariations(product) && (
             <div className="mt-5 sm:mt-6">
-              <p className="text-[13px] font-semibold uppercase tracking-wider text-muted">Size: <span className="text-ink">{v?.label}</span></p>
+              <p className="text-[13px] font-semibold uppercase tracking-wider text-muted">{product.sizeLabel ?? "Size"}: <span className="text-ink">{v?.label}</span></p>
               <div className="mt-2.5 flex flex-wrap gap-2">
                 {product.variations.map((x) => (
                   <button

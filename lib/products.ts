@@ -13,6 +13,8 @@ export type Variation = {
   /** Colour key (matches Product.colors) and size, when the product has both. */
   color?: string;
   size?: string;
+  /** Photo to show when this design is selected. */
+  imageIndex?: number;
   price: number;
   regularPrice?: number | null;
   stock: number;
