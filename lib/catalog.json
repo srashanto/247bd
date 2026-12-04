@@ -9659,5 +9659,128 @@
         "imageIndex": 3
       }
     ]
+  },
+  {
+    "id": "361-floral-football",
+    "slug": "361-floral-football",
+    "name": "361° Floral Football",
+    "title": "361° Floral Football – Sizes 4 and 5",
+    "brand": "361°",
+    "gender": "unisex",
+    "category": "footballs",
+    "price": 1370,
+    "stock": 0,
+    "colors": [
+      {
+        "key": "orange-green",
+        "name": "Orange / Green",
+        "hex": "linear-gradient(135deg,#ef8228 50%,#3fa887 50%)",
+        "images": [
+          0
+        ]
+      },
+      {
+        "key": "sky-pink",
+        "name": "Sky Blue / Pink",
+        "hex": "linear-gradient(135deg,#6acde5 50%,#dc78a3 50%)",
+        "images": [
+          1
+        ]
+      },
+      {
+        "key": "navy-blue",
+        "name": "Navy / Light Blue",
+        "hex": "linear-gradient(135deg,#354589 50%,#80b9d4 50%)",
+        "images": [
+          2
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "id": "orange-green-4",
+        "label": "Orange / Green, Size 4",
+        "color": "orange-green",
+        "size": "4",
+        "price": 1370,
+        "stock": 10
+      },
+      {
+        "id": "orange-green-5",
+        "label": "Orange / Green, Size 5",
+        "color": "orange-green",
+        "size": "5",
+        "price": 1580,
+        "stock": 10
+      },
+      {
+        "id": "sky-pink-4",
+        "label": "Sky Blue / Pink, Size 4",
+        "color": "sky-pink",
+        "size": "4",
+        "price": 1370,
+        "stock": 10
+      },
+      {
+        "id": "sky-pink-5",
+        "label": "Sky Blue / Pink, Size 5",
+        "color": "sky-pink",
+        "size": "5",
+        "price": 1580,
+        "stock": 10
+      },
+      {
+        "id": "navy-blue-4",
+        "label": "Navy / Light Blue, Size 4",
+        "color": "navy-blue",
+        "size": "4",
+        "price": 1370,
+        "stock": 10
+      },
+      {
+        "id": "navy-blue-5",
+        "label": "Navy / Light Blue, Size 5",
+        "color": "navy-blue",
+        "size": "5",
+        "price": 1580,
+        "stock": 10
+      }
+    ],
+    "images": [
+      {
+        "src": "/products/361-floral-orange-green.webp",
+        "thumb": "/products/361-floral-orange-green.webp"
+      },
+      {
+        "src": "/products/361-floral-sky-pink.webp",
+        "thumb": "/products/361-floral-sky-pink.webp"
+      },
+      {
+        "src": "/products/361-floral-navy-blue.webp",
+        "thumb": "/products/361-floral-navy-blue.webp"
+      },
+      {
+        "src": "/products/361-floral-colours.webp",
+        "thumb": "/products/361-floral-colours.webp"
+      },
+      {
+        "src": "/products/361-floral-goal.webp",
+        "thumb": "/products/361-floral-goal.webp"
+      },
+      {
+        "src": "/products/361-floral-surface.webp",
+        "thumb": "/products/361-floral-surface.webp"
+      },
+      {
+        "src": "/products/361-floral-construction.webp",
+        "thumb": "/products/361-floral-construction.webp"
+      }
+    ],
+    "details": [
+      6
+    ],
+    "description": "A white football with a textured PVC cover and two-tone floral graphics. Machine-stitched panels surround a nylon-wound rubber bladder. Choose your colour and ball size. The photos show the size 5 ball in each colour.",
+    "published": true,
+    "sort": 25
   }
 ]
