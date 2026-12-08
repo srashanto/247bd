@@ -9782,5 +9782,587 @@
     "description": "A white football with a textured PVC cover and two-tone floral graphics. Machine-stitched panels surround a nylon-wound rubber bladder. Choose your colour and ball size. The photos show the size 5 ball in each colour.",
     "published": true,
     "sort": 25
+  },
+  {
+    "id": "goalkeeper-gloves",
+    "slug": "football-goalkeeper-gloves",
+    "name": "Football Goalkeeper Gloves",
+    "title": "Football Goalkeeper Gloves – Latex Palm, Finger Protection, Sizes 5–10, Optional Double Shin Guards",
+    "brand": "247BD",
+    "gender": "unisex",
+    "category": "accessories",
+    "price": 1090,
+    "regularPrice": 1090,
+    "stock": 0,
+    "colors": [
+      {
+        "key": "neon-green",
+        "name": "Neon Green",
+        "hex": "#B6E61E",
+        "images": [
+          0,
+          4,
+          8,
+          9
+        ]
+      },
+      {
+        "key": "blue",
+        "name": "Blue",
+        "hex": "#1F6FE0",
+        "images": [
+          1,
+          5,
+          8
+        ]
+      },
+      {
+        "key": "red",
+        "name": "Red / Yellow",
+        "hex": "linear-gradient(135deg,#D92323 50%,#F2D024 50%)",
+        "images": [
+          2,
+          6,
+          8
+        ]
+      },
+      {
+        "key": "orange",
+        "name": "Orange / Yellow",
+        "hex": "linear-gradient(135deg,#F26B1D 50%,#F2D024 50%)",
+        "images": [
+          3,
+          7,
+          8,
+          10
+        ]
+      }
+    ],
+    "details": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "badge": "New",
+    "description": "Football goalkeeper gloves with a full latex palm for grip, finger protection design, a leather-wrapped backhand and an adjustable Velcro wrist strap. Breathable, flexible and lightweight, for adults and kids.\n\nChoose your colour and glove size (5–10, see the size chart). Gloves only, or add double shin guards: two pairs of shin guards with a hardened shell and EVA padding (shin guard colour is sent at random).",
+    "ingredients": [
+      "Product: Football goalkeeper gloves, 1 pair",
+      "Palm: Full latex",
+      "Design: Finger protection, breathable fingers",
+      "Backhand: Leather-wrapped",
+      "Wrist: Velcro strap, adjustable fit",
+      "Colours: Neon Green, Blue, Red / Yellow, Orange / Yellow",
+      "Glove sizes: 5, 6, 7, 8, 9, 10",
+      "Option: Gloves only, or with double shin guards (2 pairs, colour sent at random)"
+    ],
+    "benefits": [
+      "Full latex palm for grip on the ball",
+      "Finger protection design",
+      "Breathable, flexible and lightweight",
+      "Adjustable Velcro wrist strap",
+      "Optional double shin guards with EVA padding"
+    ],
+    "howToUse": [
+      "Measure your middle finger and palm length, then pick your glove size from the size chart.",
+      "Choose gloves only, or add the double shin guards option.",
+      "Wipe the latex palm clean after use and air dry away from direct heat."
+    ],
+    "published": true,
+    "sort": 26,
+    "images": [
+      {
+        "src": "/products/goalkeeper-gloves-green-shin-guards.svg",
+        "thumb": "/products/goalkeeper-gloves-green-shin-guards.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-blue-shin-guards.svg",
+        "thumb": "/products/goalkeeper-gloves-blue-shin-guards.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-red-shin-guards.svg",
+        "thumb": "/products/goalkeeper-gloves-red-shin-guards.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-orange-shin-guards.svg",
+        "thumb": "/products/goalkeeper-gloves-orange-shin-guards.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-green.svg",
+        "thumb": "/products/goalkeeper-gloves-green.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-blue.svg",
+        "thumb": "/products/goalkeeper-gloves-blue.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-red.svg",
+        "thumb": "/products/goalkeeper-gloves-red.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-orange.svg",
+        "thumb": "/products/goalkeeper-gloves-orange.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-colours.svg",
+        "thumb": "/products/goalkeeper-gloves-colours.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-features.svg",
+        "thumb": "/products/goalkeeper-gloves-features.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-promo.svg",
+        "thumb": "/products/goalkeeper-gloves-promo.svg"
+      },
+      {
+        "src": "/products/goalkeeper-gloves-size-chart.svg",
+        "thumb": "/products/goalkeeper-gloves-size-chart.svg"
+      },
+      {
+        "src": "/products/shin-guards-features.svg",
+        "thumb": "/products/shin-guards-features.svg"
+      },
+      {
+        "src": "/products/shin-guards-details.svg",
+        "thumb": "/products/shin-guards-details.svg"
+      }
+    ],
+    "variations": [
+      {
+        "id": "neon-green-5-gloves-only",
+        "label": "Neon Green, Size 5, Gloves only",
+        "color": "neon-green",
+        "size": "5 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-5-with-shin-guards",
+        "label": "Neon Green, Size 5, With double shin guards",
+        "color": "neon-green",
+        "size": "5 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-6-gloves-only",
+        "label": "Neon Green, Size 6, Gloves only",
+        "color": "neon-green",
+        "size": "6 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-6-with-shin-guards",
+        "label": "Neon Green, Size 6, With double shin guards",
+        "color": "neon-green",
+        "size": "6 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-7-gloves-only",
+        "label": "Neon Green, Size 7, Gloves only",
+        "color": "neon-green",
+        "size": "7 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-7-with-shin-guards",
+        "label": "Neon Green, Size 7, With double shin guards",
+        "color": "neon-green",
+        "size": "7 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-8-gloves-only",
+        "label": "Neon Green, Size 8, Gloves only",
+        "color": "neon-green",
+        "size": "8 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-8-with-shin-guards",
+        "label": "Neon Green, Size 8, With double shin guards",
+        "color": "neon-green",
+        "size": "8 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-9-gloves-only",
+        "label": "Neon Green, Size 9, Gloves only",
+        "color": "neon-green",
+        "size": "9 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-9-with-shin-guards",
+        "label": "Neon Green, Size 9, With double shin guards",
+        "color": "neon-green",
+        "size": "9 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-10-gloves-only",
+        "label": "Neon Green, Size 10, Gloves only",
+        "color": "neon-green",
+        "size": "10 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-10-with-shin-guards",
+        "label": "Neon Green, Size 10, With double shin guards",
+        "color": "neon-green",
+        "size": "10 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-5-gloves-only",
+        "label": "Blue, Size 5, Gloves only",
+        "color": "blue",
+        "size": "5 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-5-with-shin-guards",
+        "label": "Blue, Size 5, With double shin guards",
+        "color": "blue",
+        "size": "5 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-6-gloves-only",
+        "label": "Blue, Size 6, Gloves only",
+        "color": "blue",
+        "size": "6 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-6-with-shin-guards",
+        "label": "Blue, Size 6, With double shin guards",
+        "color": "blue",
+        "size": "6 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-7-gloves-only",
+        "label": "Blue, Size 7, Gloves only",
+        "color": "blue",
+        "size": "7 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-7-with-shin-guards",
+        "label": "Blue, Size 7, With double shin guards",
+        "color": "blue",
+        "size": "7 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-8-gloves-only",
+        "label": "Blue, Size 8, Gloves only",
+        "color": "blue",
+        "size": "8 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-8-with-shin-guards",
+        "label": "Blue, Size 8, With double shin guards",
+        "color": "blue",
+        "size": "8 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-9-gloves-only",
+        "label": "Blue, Size 9, Gloves only",
+        "color": "blue",
+        "size": "9 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-9-with-shin-guards",
+        "label": "Blue, Size 9, With double shin guards",
+        "color": "blue",
+        "size": "9 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-10-gloves-only",
+        "label": "Blue, Size 10, Gloves only",
+        "color": "blue",
+        "size": "10 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-10-with-shin-guards",
+        "label": "Blue, Size 10, With double shin guards",
+        "color": "blue",
+        "size": "10 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-5-gloves-only",
+        "label": "Red / Yellow, Size 5, Gloves only",
+        "color": "red",
+        "size": "5 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-5-with-shin-guards",
+        "label": "Red / Yellow, Size 5, With double shin guards",
+        "color": "red",
+        "size": "5 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-6-gloves-only",
+        "label": "Red / Yellow, Size 6, Gloves only",
+        "color": "red",
+        "size": "6 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-6-with-shin-guards",
+        "label": "Red / Yellow, Size 6, With double shin guards",
+        "color": "red",
+        "size": "6 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-7-gloves-only",
+        "label": "Red / Yellow, Size 7, Gloves only",
+        "color": "red",
+        "size": "7 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-7-with-shin-guards",
+        "label": "Red / Yellow, Size 7, With double shin guards",
+        "color": "red",
+        "size": "7 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-8-gloves-only",
+        "label": "Red / Yellow, Size 8, Gloves only",
+        "color": "red",
+        "size": "8 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-8-with-shin-guards",
+        "label": "Red / Yellow, Size 8, With double shin guards",
+        "color": "red",
+        "size": "8 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-9-gloves-only",
+        "label": "Red / Yellow, Size 9, Gloves only",
+        "color": "red",
+        "size": "9 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-9-with-shin-guards",
+        "label": "Red / Yellow, Size 9, With double shin guards",
+        "color": "red",
+        "size": "9 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-10-gloves-only",
+        "label": "Red / Yellow, Size 10, Gloves only",
+        "color": "red",
+        "size": "10 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-10-with-shin-guards",
+        "label": "Red / Yellow, Size 10, With double shin guards",
+        "color": "red",
+        "size": "10 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-5-gloves-only",
+        "label": "Orange / Yellow, Size 5, Gloves only",
+        "color": "orange",
+        "size": "5 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-5-with-shin-guards",
+        "label": "Orange / Yellow, Size 5, With double shin guards",
+        "color": "orange",
+        "size": "5 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-6-gloves-only",
+        "label": "Orange / Yellow, Size 6, Gloves only",
+        "color": "orange",
+        "size": "6 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-6-with-shin-guards",
+        "label": "Orange / Yellow, Size 6, With double shin guards",
+        "color": "orange",
+        "size": "6 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-7-gloves-only",
+        "label": "Orange / Yellow, Size 7, Gloves only",
+        "color": "orange",
+        "size": "7 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-7-with-shin-guards",
+        "label": "Orange / Yellow, Size 7, With double shin guards",
+        "color": "orange",
+        "size": "7 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-8-gloves-only",
+        "label": "Orange / Yellow, Size 8, Gloves only",
+        "color": "orange",
+        "size": "8 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-8-with-shin-guards",
+        "label": "Orange / Yellow, Size 8, With double shin guards",
+        "color": "orange",
+        "size": "8 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-9-gloves-only",
+        "label": "Orange / Yellow, Size 9, Gloves only",
+        "color": "orange",
+        "size": "9 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-9-with-shin-guards",
+        "label": "Orange / Yellow, Size 9, With double shin guards",
+        "color": "orange",
+        "size": "9 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-10-gloves-only",
+        "label": "Orange / Yellow, Size 10, Gloves only",
+        "color": "orange",
+        "size": "10 · Gloves only",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-10-with-shin-guards",
+        "label": "Orange / Yellow, Size 10, With double shin guards",
+        "color": "orange",
+        "size": "10 · With shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      }
+    ]
   }
 ]
