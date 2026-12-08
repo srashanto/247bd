@@ -9855,7 +9855,8 @@
       "Backhand: Leather-wrapped",
       "Wrist: Velcro strap, adjustable fit",
       "Colours: Neon Green, Blue, Red / Yellow, Orange / Yellow",
-      "Option: Gloves only, or with double shin guards (2 pairs, colour sent at random)"
+      "Option: Gloves only, or with double shin guards (2 pairs, colour sent at random)",
+      "Sizes: 5, 6, 7, 8, 9, 10"
     ],
     "benefits": [
       "Full latex palm for grip on the ball",
@@ -9931,73 +9932,433 @@
     ],
     "variations": [
       {
-        "id": "neon-green-gloves-only",
-        "label": "Neon Green, Gloves only",
+        "id": "neon-green-size-5",
+        "label": "Neon Green, Size 5",
         "color": "neon-green",
-        "size": "Gloves only",
+        "size": "5",
         "price": 1090,
         "regularPrice": null,
         "stock": 10
       },
       {
-        "id": "neon-green-with-shin-guards",
-        "label": "Neon Green, With double shin guards",
+        "id": "neon-green-size-5-shin-guards",
+        "label": "Neon Green, Size 5 + Shin guards",
         "color": "neon-green",
-        "size": "+ Shin guards",
+        "size": "5 · + Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
       },
       {
-        "id": "blue-gloves-only",
-        "label": "Blue, Gloves only",
+        "id": "neon-green-size-6",
+        "label": "Neon Green, Size 6",
+        "color": "neon-green",
+        "size": "6",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-6-shin-guards",
+        "label": "Neon Green, Size 6 + Shin guards",
+        "color": "neon-green",
+        "size": "6 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-7",
+        "label": "Neon Green, Size 7",
+        "color": "neon-green",
+        "size": "7",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-7-shin-guards",
+        "label": "Neon Green, Size 7 + Shin guards",
+        "color": "neon-green",
+        "size": "7 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-8",
+        "label": "Neon Green, Size 8",
+        "color": "neon-green",
+        "size": "8",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-8-shin-guards",
+        "label": "Neon Green, Size 8 + Shin guards",
+        "color": "neon-green",
+        "size": "8 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-9",
+        "label": "Neon Green, Size 9",
+        "color": "neon-green",
+        "size": "9",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-9-shin-guards",
+        "label": "Neon Green, Size 9 + Shin guards",
+        "color": "neon-green",
+        "size": "9 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-10",
+        "label": "Neon Green, Size 10",
+        "color": "neon-green",
+        "size": "10",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-size-10-shin-guards",
+        "label": "Neon Green, Size 10 + Shin guards",
+        "color": "neon-green",
+        "size": "10 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-size-5",
+        "label": "Blue, Size 5",
         "color": "blue",
-        "size": "Gloves only",
+        "size": "5",
         "price": 1090,
         "regularPrice": null,
         "stock": 10
       },
       {
-        "id": "blue-with-shin-guards",
-        "label": "Blue, With double shin guards",
+        "id": "blue-size-5-shin-guards",
+        "label": "Blue, Size 5 + Shin guards",
         "color": "blue",
-        "size": "+ Shin guards",
+        "size": "5 · + Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
       },
       {
-        "id": "red-gloves-only",
-        "label": "Red / Yellow, Gloves only",
-        "color": "red",
-        "size": "Gloves only",
+        "id": "blue-size-6",
+        "label": "Blue, Size 6",
+        "color": "blue",
+        "size": "6",
         "price": 1090,
         "regularPrice": null,
         "stock": 10
       },
       {
-        "id": "red-with-shin-guards",
-        "label": "Red / Yellow, With double shin guards",
-        "color": "red",
-        "size": "+ Shin guards",
+        "id": "blue-size-6-shin-guards",
+        "label": "Blue, Size 6 + Shin guards",
+        "color": "blue",
+        "size": "6 · + Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
       },
       {
-        "id": "orange-gloves-only",
-        "label": "Orange / Yellow, Gloves only",
-        "color": "orange",
-        "size": "Gloves only",
+        "id": "blue-size-7",
+        "label": "Blue, Size 7",
+        "color": "blue",
+        "size": "7",
         "price": 1090,
         "regularPrice": null,
         "stock": 10
       },
       {
-        "id": "orange-with-shin-guards",
-        "label": "Orange / Yellow, With double shin guards",
+        "id": "blue-size-7-shin-guards",
+        "label": "Blue, Size 7 + Shin guards",
+        "color": "blue",
+        "size": "7 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-size-8",
+        "label": "Blue, Size 8",
+        "color": "blue",
+        "size": "8",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-size-8-shin-guards",
+        "label": "Blue, Size 8 + Shin guards",
+        "color": "blue",
+        "size": "8 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-size-9",
+        "label": "Blue, Size 9",
+        "color": "blue",
+        "size": "9",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-size-9-shin-guards",
+        "label": "Blue, Size 9 + Shin guards",
+        "color": "blue",
+        "size": "9 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-size-10",
+        "label": "Blue, Size 10",
+        "color": "blue",
+        "size": "10",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-size-10-shin-guards",
+        "label": "Blue, Size 10 + Shin guards",
+        "color": "blue",
+        "size": "10 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-5",
+        "label": "Red / Yellow, Size 5",
+        "color": "red",
+        "size": "5",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-5-shin-guards",
+        "label": "Red / Yellow, Size 5 + Shin guards",
+        "color": "red",
+        "size": "5 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-6",
+        "label": "Red / Yellow, Size 6",
+        "color": "red",
+        "size": "6",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-6-shin-guards",
+        "label": "Red / Yellow, Size 6 + Shin guards",
+        "color": "red",
+        "size": "6 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-7",
+        "label": "Red / Yellow, Size 7",
+        "color": "red",
+        "size": "7",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-7-shin-guards",
+        "label": "Red / Yellow, Size 7 + Shin guards",
+        "color": "red",
+        "size": "7 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-8",
+        "label": "Red / Yellow, Size 8",
+        "color": "red",
+        "size": "8",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-8-shin-guards",
+        "label": "Red / Yellow, Size 8 + Shin guards",
+        "color": "red",
+        "size": "8 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-9",
+        "label": "Red / Yellow, Size 9",
+        "color": "red",
+        "size": "9",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-9-shin-guards",
+        "label": "Red / Yellow, Size 9 + Shin guards",
+        "color": "red",
+        "size": "9 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-10",
+        "label": "Red / Yellow, Size 10",
+        "color": "red",
+        "size": "10",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-size-10-shin-guards",
+        "label": "Red / Yellow, Size 10 + Shin guards",
+        "color": "red",
+        "size": "10 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-5",
+        "label": "Orange / Yellow, Size 5",
         "color": "orange",
-        "size": "+ Shin guards",
+        "size": "5",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-5-shin-guards",
+        "label": "Orange / Yellow, Size 5 + Shin guards",
+        "color": "orange",
+        "size": "5 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-6",
+        "label": "Orange / Yellow, Size 6",
+        "color": "orange",
+        "size": "6",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-6-shin-guards",
+        "label": "Orange / Yellow, Size 6 + Shin guards",
+        "color": "orange",
+        "size": "6 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-7",
+        "label": "Orange / Yellow, Size 7",
+        "color": "orange",
+        "size": "7",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-7-shin-guards",
+        "label": "Orange / Yellow, Size 7 + Shin guards",
+        "color": "orange",
+        "size": "7 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-8",
+        "label": "Orange / Yellow, Size 8",
+        "color": "orange",
+        "size": "8",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-8-shin-guards",
+        "label": "Orange / Yellow, Size 8 + Shin guards",
+        "color": "orange",
+        "size": "8 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-9",
+        "label": "Orange / Yellow, Size 9",
+        "color": "orange",
+        "size": "9",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-9-shin-guards",
+        "label": "Orange / Yellow, Size 9 + Shin guards",
+        "color": "orange",
+        "size": "9 · + Shin guards",
+        "price": 1370,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-10",
+        "label": "Orange / Yellow, Size 10",
+        "color": "orange",
+        "size": "10",
+        "price": 1090,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-size-10-shin-guards",
+        "label": "Orange / Yellow, Size 10 + Shin guards",
+        "color": "orange",
+        "size": "10 · + Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
