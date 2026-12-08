@@ -257,19 +257,43 @@ function ProductsAdmin() {
     load();
   }
 
-  /** Copies newer descriptions from the bundled catalog, keeping prices, stock and everything else. */
+  /**
+   * Copies newer descriptions, colours and size/option variations from the bundled catalog.
+   * Import only adds missing products, so without this a product imported before new sizes
+   * were added to the catalog would never show them. Option price/stock edited in the admin
+   * panel are kept for variations that already exist; photos and product price stay as they are.
+   */
   async function syncDescriptions() {
     if (!list) return;
     const changed = list.flatMap((p) => {
       const s = staticProducts.find((x) => x.slug === p.slug);
-      return s && s.description && s.description !== p.description ? [{ ...p, description: s.description }] : [];
+      if (!s) return [];
+      const variations = (s.variations ?? []).map((v) => {
+        const old = (p.variations ?? []).find((x) => x.id === v.id);
+        return old ? { ...v, price: old.price, regularPrice: old.regularPrice, stock: old.stock } : v;
+      });
+      const next = {
+        ...p,
+        description: s.description ?? p.description,
+        title: s.title ?? p.title,
+        colors: s.colors ?? p.colors,
+        sizeLabel: s.sizeLabel ?? p.sizeLabel,
+        variations: variations.length ? variations : p.variations,
+      };
+      const differs =
+        next.description !== p.description ||
+        next.title !== p.title ||
+        JSON.stringify(next.colors ?? null) !== JSON.stringify(p.colors ?? null) ||
+        next.sizeLabel !== p.sizeLabel ||
+        JSON.stringify(next.variations ?? []) !== JSON.stringify(p.variations ?? []);
+      return differs ? [next] : [];
     });
     if (!changed.length) return;
     setBusy(true);
     const { error } = await db.from("products").upsert(changed.map(toRow));
     setBusy(false);
     if (error) return setToast(errorMessage(error));
-    setToast(`Updated ${changed.length} descriptions.`);
+    setToast(`Updated ${changed.length} products.`);
     load();
   }
 
@@ -314,7 +338,14 @@ function ProductsAdmin() {
   const oldCount = list.filter((p) => !categorySlugs.has(p.category)).length;
   const outdated = list.filter((p) => {
     const s = staticProducts.find((x) => x.slug === p.slug);
-    return s?.description && s.description !== p.description;
+    if (!s) return false;
+    return (
+      (s.description && s.description !== p.description) ||
+      (s.title && s.title !== p.title) ||
+      JSON.stringify(s.colors ?? null) !== JSON.stringify(p.colors ?? null) ||
+      (s.sizeLabel ?? undefined) !== (p.sizeLabel ?? undefined) ||
+      JSON.stringify((s.variations ?? []).map((v) => v.id)) !== JSON.stringify((p.variations ?? []).map((v) => v.id))
+    );
   }).length;
 
   return (
@@ -342,8 +373,8 @@ function ProductsAdmin() {
 
       {outdated > 0 && (
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3 border border-gold/50 bg-gold-soft p-4 text-[15px]">
-          <span>{outdated} starter product description{outdated === 1 ? " has" : "s have"} an update. Prices, stock and photos stay as they are.</span>
-          <button disabled={busy} onClick={syncDescriptions} className={btn}>{busy ? "Updating…" : "Update descriptions"}</button>
+          <span>{outdated} starter product{outdated === 1 ? " has" : "s have"} an update (description, colours, sizes and options). Photos stay as they are.</span>
+          <button disabled={busy} onClick={syncDescriptions} className={btn}>{busy ? "Updating…" : "Update starter products"}</button>
         </div>
       )}
 
@@ -428,3 +459,4 @@ export default function ProductsPage() {
     </Suspense>
   );
 }
+
