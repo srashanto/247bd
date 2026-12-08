@@ -9943,7 +9943,7 @@
         "id": "neon-green-with-shin-guards",
         "label": "Neon Green, With double shin guards",
         "color": "neon-green",
-        "size": "With double shin guards",
+        "size": "+ Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
@@ -9961,7 +9961,7 @@
         "id": "blue-with-shin-guards",
         "label": "Blue, With double shin guards",
         "color": "blue",
-        "size": "With double shin guards",
+        "size": "+ Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
@@ -9979,7 +9979,7 @@
         "id": "red-with-shin-guards",
         "label": "Red / Yellow, With double shin guards",
         "color": "red",
-        "size": "With double shin guards",
+        "size": "+ Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
@@ -9997,7 +9997,7 @@
         "id": "orange-with-shin-guards",
         "label": "Orange / Yellow, With double shin guards",
         "color": "orange",
-        "size": "With double shin guards",
+        "size": "+ Shin guards",
         "price": 1370,
         "regularPrice": null,
         "stock": 10
