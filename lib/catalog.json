@@ -10364,5 +10364,152 @@
         "stock": 10
       }
     ]
+  },
+  {
+    "id": "alre-badminton-racket",
+    "slug": "alre-badminton-racket",
+    "name": "ALRE Badminton Racket",
+    "title": "ALRE Carbon Fiber Badminton Racket – Lightweight 80g, Black & White, Single or Pair",
+    "brand": "ALRE",
+    "gender": "unisex",
+    "category": "accessories",
+    "price": 1380,
+    "regularPrice": 1380,
+    "stock": 0,
+    "colors": [
+      {
+        "key": "black",
+        "name": "Black",
+        "hex": "#111111",
+        "images": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "key": "white",
+        "name": "White",
+        "hex": "#F5F5F5",
+        "images": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "details": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "badge": "New",
+    "sizeLabel": "Pack",
+    "description": "ALRE full carbon fiber badminton racket with a high-tensile, pressure-resistant frame and an aerodynamic profile for faster swing speed and powerful smashes. Lightweight at about 80g with a high-elastic shaft.\n\nChoose black or white. Single racket, or take the double (pair) pack for matches with a partner.",
+    "ingredients": [
+      "Product: ALRE badminton racket",
+      "Material: Full carbon fiber (CF 90%)",
+      "Weight: About 80g",
+      "Frame: High-tensile, pressure-resistant, aerodynamic profile",
+      "Colours: Black, White",
+      "Pack: Single, or Double (pair)"
+    ],
+    "benefits": [
+      "Lightweight carbon fiber build for fast swings",
+      "Aerodynamic frame profile",
+      "High-elastic shaft for stronger smashes",
+      "Supports high string tension"
+    ],
+    "howToUse": [
+      "Choose your colour and single or double pack.",
+      "Warm up before full-power smashes.",
+      "Store the racket in its cover away from direct heat."
+    ],
+    "published": true,
+    "sort": 27,
+    "images": [
+      {
+        "src": "/products/alre-badminton-racket-black-pair.svg",
+        "thumb": "/products/alre-badminton-racket-black-pair.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-white-pair.svg",
+        "thumb": "/products/alre-badminton-racket-white-pair.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-black-white-pair.svg",
+        "thumb": "/products/alre-badminton-racket-black-white-pair.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-white-features.svg",
+        "thumb": "/products/alre-badminton-racket-white-features.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-dual-colour.svg",
+        "thumb": "/products/alre-badminton-racket-dual-colour.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-frame.svg",
+        "thumb": "/products/alre-badminton-racket-frame.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-carbon.svg",
+        "thumb": "/products/alre-badminton-racket-carbon.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-aero.svg",
+        "thumb": "/products/alre-badminton-racket-aero.svg"
+      },
+      {
+        "src": "/products/alre-badminton-racket-power.svg",
+        "thumb": "/products/alre-badminton-racket-power.svg"
+      }
+    ],
+    "variations": [
+      {
+        "id": "black-single",
+        "label": "Black, Single",
+        "color": "black",
+        "size": "Single",
+        "price": 1380,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "black-double",
+        "label": "Black, Double",
+        "color": "black",
+        "size": "Double",
+        "price": 2290,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "white-single",
+        "label": "White, Single",
+        "color": "white",
+        "size": "Single",
+        "price": 1380,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "white-double",
+        "label": "White, Double",
+        "color": "white",
+        "size": "Double",
+        "price": 2290,
+        "regularPrice": null,
+        "stock": 10
+      }
+    ]
   }
 ]
