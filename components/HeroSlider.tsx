@@ -8,25 +8,25 @@ type Slide = { key: string; img: string; pos: string; motion: string; kicker: st
 
 const slides: Slide[] = [
   {
-    key: "strike", img: "/banner/kick.jpg", pos: "62% 50%", motion: "a",
-    kicker: "247BD · Football store",
+    key: "football", img: "/banner/kick.jpg", pos: "62% 50%", motion: "a",
+    kicker: "247BD · Sports store",
     lines: ["Strike", "like a pro."],
     text: "Long-stud boots, match balls and kit for every player. Cash on delivery all over Bangladesh.",
-    cta: "Shop all gear", href: "/products/",
-  },
-  {
-    key: "fast", img: "/banner/dribble.jpg", pos: "55% 50%", motion: "b",
-    kicker: "New boots just landed",
-    lines: ["Fast feet.", "Fresh boots."],
-    text: "Meike long-stud boots in 4 colours, sizes EU 35 to 45. Pick your pair and order today.",
     cta: "Shop boots", href: categoryHref("boots"),
   },
   {
-    key: "pay", img: "/banner/kick.jpg", pos: "78% 78%", motion: "c",
-    kicker: "No advance. No stress.",
-    lines: ["Play hard.", "Pay later."],
-    text: "Order online, check your gear when it arrives, then pay. Help on WhatsApp if you are unsure about a size.",
-    cta: "How it works", href: "/help/",
+    key: "badminton", img: "/products/alre-badminton-racket-black-white-pair.svg", pos: "50% 45%", motion: "b",
+    kicker: "New: Badminton",
+    lines: ["Smash", "harder."],
+    text: "ALRE carbon racket in black or white. Single ৳1,380, pair ৳2,290. Cash on delivery.",
+    cta: "Shop racket", href: "/products/alre-badminton-racket/",
+  },
+  {
+    key: "gloves", img: "/products/goalkeeper-gloves-colours.svg", pos: "50% 45%", motion: "c",
+    kicker: "Goalkeeper gear",
+    lines: ["Safe hands.", "Every save."],
+    text: "Goalkeeper gloves in 4 colours, sizes 5 to 10, from ৳1,090. Pay when it arrives.",
+    cta: "Shop gloves", href: "/products/football-goalkeeper-gloves/",
   },
 ];
 
