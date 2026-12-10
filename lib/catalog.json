@@ -10511,5 +10511,132 @@
         "stock": 10
       }
     ]
+  },
+  {
+    "id": "world-cup-style-football",
+    "slug": "world-cup-style-football-size-5",
+    "name": "World Cup Style Football",
+    "title": "World Cup Style Replica Football – Thermal Bonded Seamless, Size 5, Blue Black & Pink Pixel",
+    "brand": "247BD",
+    "gender": "unisex",
+    "category": "footballs",
+    "price": 1170,
+    "regularPrice": 1170,
+    "stock": 0,
+    "colors": [
+      {
+        "key": "blue",
+        "name": "Blue Pixel",
+        "hex": "linear-gradient(135deg,#F2F2F2 50%,#1E7FD6 50%)",
+        "images": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "key": "black",
+        "name": "Black Pixel",
+        "hex": "linear-gradient(135deg,#F2F2F2 50%,#222222 50%)",
+        "images": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "key": "pink",
+        "name": "Pink Pixel",
+        "hex": "linear-gradient(135deg,#F2F2F2 50%,#E5188B 50%)",
+        "images": [
+          2,
+          3
+        ]
+      }
+    ],
+    "details": [
+      2,
+      3,
+      5
+    ],
+    "badge": "New",
+    "sizeLabel": "Size",
+    "description": "World Cup style replica football with thermal-bonded, seamless panels for a smooth surface and stable flight. Pixel graphics in blue, black/grey and pink/yellow.\n\nSize 5 standard match size. Wear-resistant surface suitable for grass and concrete play. This is a replica-style ball, not an official FIFA product.",
+    "ingredients": [
+      "Product: Football (replica style)",
+      "Panels: Thermal bonded, seamless",
+      "Size: 5",
+      "Colours: Blue Pixel, Black Pixel, Pink Pixel"
+    ],
+    "benefits": [
+      "Thermal-bonded seamless panels",
+      "Smooth surface, stable flight",
+      "Wear-resistant for grass and concrete",
+      "Size 5 standard match size"
+    ],
+    "howToUse": [
+      "Inflate with a moistened needle until firm but not rock-hard.",
+      "Wipe clean with a damp cloth after play.",
+      "Store away from direct heat."
+    ],
+    "published": true,
+    "sort": 28,
+    "images": [
+      {
+        "src": "/products/world-cup-style-football-blue.svg",
+        "thumb": "/products/world-cup-style-football-blue.svg"
+      },
+      {
+        "src": "/products/world-cup-style-football-black.svg",
+        "thumb": "/products/world-cup-style-football-black.svg"
+      },
+      {
+        "src": "/products/world-cup-style-football-pitch.svg",
+        "thumb": "/products/world-cup-style-football-pitch.svg"
+      },
+      {
+        "src": "/products/world-cup-style-football-colours.svg",
+        "thumb": "/products/world-cup-style-football-colours.svg"
+      },
+      {
+        "src": "/products/world-cup-style-football-studio.svg",
+        "thumb": "/products/world-cup-style-football-studio.svg"
+      },
+      {
+        "src": "/products/world-cup-style-football-concrete.svg",
+        "thumb": "/products/world-cup-style-football-concrete.svg"
+      }
+    ],
+    "variations": [
+      {
+        "id": "blue-5",
+        "label": "Blue Pixel, Size 5",
+        "color": "blue",
+        "size": "5",
+        "price": 1170,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "black-5",
+        "label": "Black Pixel, Size 5",
+        "color": "black",
+        "size": "5",
+        "price": 1170,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "pink-5",
+        "label": "Pink Pixel, Size 5",
+        "color": "pink",
+        "size": "5",
+        "price": 1170,
+        "regularPrice": null,
+        "stock": 10
+      }
+    ]
   }
 ]
