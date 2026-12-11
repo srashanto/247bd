@@ -10638,5 +10638,438 @@
         "stock": 10
       }
     ]
+  },
+  {
+    "id": "fs-anti-slip-football-grip-socks",
+    "slug": "fs-anti-slip-football-grip-socks",
+    "name": "FS Anti-Slip Football Grip Socks",
+    "title": "FS Anti-Slip Football Grip Socks – Grip Dots, Breathable, Size 38-44, 12 Colours",
+    "brand": "FS",
+    "gender": "unisex",
+    "category": "accessories",
+    "price": 200,
+    "regularPrice": 200,
+    "stock": 0,
+    "colors": [
+      {
+        "key": "pink",
+        "name": "Pink",
+        "hex": "#FF2E88",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "red",
+        "name": "Red",
+        "hex": "#E02020",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "sky-blue",
+        "name": "Sky Blue",
+        "hex": "#A8D8F0",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "navy",
+        "name": "Navy",
+        "hex": "#141E46",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "purple",
+        "name": "Purple",
+        "hex": "#7B1FA2",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "neon-green",
+        "name": "Neon Green",
+        "hex": "#7CFC00",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "blue",
+        "name": "Blue",
+        "hex": "#2040D0",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "black",
+        "name": "Black",
+        "hex": "#111111",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "white",
+        "name": "White",
+        "hex": "#F5F5F5",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "yellow",
+        "name": "Yellow",
+        "hex": "#FFE600",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "orange",
+        "name": "Orange",
+        "hex": "#FF8C00",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "key": "green",
+        "name": "Green",
+        "hex": "#0A9B4D",
+        "images": [
+          0,
+          1,
+          4,
+          7
+        ]
+      }
+    ],
+    "details": [
+      7,
+      8,
+      9
+    ],
+    "badge": "New",
+    "sizeLabel": "Pack",
+    "description": "FS anti-slip football grip socks with full-sole grip dots that stop your foot sliding inside the boot for better control and quicker starts. Breathable mesh foot panel keeps feet dry, elastic mid-calf cuff stays up without digging in.\n\nOne size fits EU 38-44. 12 colours available. Choose One Pair for ৳200 or Two Pairs for ৳350.",
+    "ingredients": [
+      "Product: Anti-slip football grip socks",
+      "Material: Polyester fibre (imitation nylon)",
+      "Size: One size, EU 38-44",
+      "Colours: Pink, Red, Sky Blue, Navy, Purple, Neon Green, Blue, Black, White, Yellow, Orange, Green"
+    ],
+    "benefits": [
+      "Full-sole anti-slip grip dots",
+      "Breathable, moisture-wicking mesh",
+      "Elastic cuff, snug fit",
+      "One size EU 38-44, 12 colours"
+    ],
+    "howToUse": [
+      "Wear with football boots or trainers for grip.",
+      "Wash at 30C, do not bleach.",
+      "Hang dry."
+    ],
+    "published": true,
+    "sort": 29,
+    "images": [
+      {
+        "src": "/products/fs-grip-socks-colours.svg",
+        "thumb": "/products/fs-grip-socks-colours.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-worn.svg",
+        "thumb": "/products/fs-grip-socks-worn.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-pink.svg",
+        "thumb": "/products/fs-grip-socks-pink.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-white-pair.svg",
+        "thumb": "/products/fs-grip-socks-white-pair.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-colours-7.svg",
+        "thumb": "/products/fs-grip-socks-colours-7.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-orange.svg",
+        "thumb": "/products/fs-grip-socks-orange.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-black.svg",
+        "thumb": "/products/fs-grip-socks-black.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-specs.svg",
+        "thumb": "/products/fs-grip-socks-specs.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-parameters.svg",
+        "thumb": "/products/fs-grip-socks-parameters.svg"
+      },
+      {
+        "src": "/products/fs-grip-socks-functional.svg",
+        "thumb": "/products/fs-grip-socks-functional.svg"
+      }
+    ],
+    "variations": [
+      {
+        "id": "pink-one-pair",
+        "label": "Pink, One Pair",
+        "color": "pink",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "pink-two-pairs",
+        "label": "Pink, Two Pairs",
+        "color": "pink",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-one-pair",
+        "label": "Red, One Pair",
+        "color": "red",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "red-two-pairs",
+        "label": "Red, Two Pairs",
+        "color": "red",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "sky-blue-one-pair",
+        "label": "Sky Blue, One Pair",
+        "color": "sky-blue",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "sky-blue-two-pairs",
+        "label": "Sky Blue, Two Pairs",
+        "color": "sky-blue",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "navy-one-pair",
+        "label": "Navy, One Pair",
+        "color": "navy",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "navy-two-pairs",
+        "label": "Navy, Two Pairs",
+        "color": "navy",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "purple-one-pair",
+        "label": "Purple, One Pair",
+        "color": "purple",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "purple-two-pairs",
+        "label": "Purple, Two Pairs",
+        "color": "purple",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-one-pair",
+        "label": "Neon Green, One Pair",
+        "color": "neon-green",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "neon-green-two-pairs",
+        "label": "Neon Green, Two Pairs",
+        "color": "neon-green",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-one-pair",
+        "label": "Blue, One Pair",
+        "color": "blue",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "blue-two-pairs",
+        "label": "Blue, Two Pairs",
+        "color": "blue",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "black-one-pair",
+        "label": "Black, One Pair",
+        "color": "black",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "black-two-pairs",
+        "label": "Black, Two Pairs",
+        "color": "black",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "white-one-pair",
+        "label": "White, One Pair",
+        "color": "white",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "white-two-pairs",
+        "label": "White, Two Pairs",
+        "color": "white",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "yellow-one-pair",
+        "label": "Yellow, One Pair",
+        "color": "yellow",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "yellow-two-pairs",
+        "label": "Yellow, Two Pairs",
+        "color": "yellow",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-one-pair",
+        "label": "Orange, One Pair",
+        "color": "orange",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "orange-two-pairs",
+        "label": "Orange, Two Pairs",
+        "color": "orange",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "green-one-pair",
+        "label": "Green, One Pair",
+        "color": "green",
+        "size": "One Pair",
+        "price": 200,
+        "regularPrice": null,
+        "stock": 10
+      },
+      {
+        "id": "green-two-pairs",
+        "label": "Green, Two Pairs",
+        "color": "green",
+        "size": "Two Pairs",
+        "price": 350,
+        "regularPrice": null,
+        "stock": 10
+      }
+    ]
   }
 ]
