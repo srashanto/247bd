@@ -11071,5 +11071,533 @@
         "stock": 10
       }
     ]
+  },
+  {
+    "id": "predator-style-goalkeeper-gloves",
+    "slug": "predator-style-goalkeeper-gloves",
+    "name": "Predator-Style Goalkeeper Gloves",
+    "title": "Predator-Style Goalkeeper Gloves – Thick Latex Palm, Sizes 6-11, 7 Colours",
+    "brand": "Predator Style",
+    "gender": "unisex",
+    "category": "accessories",
+    "price": 1280,
+    "regularPrice": 1280,
+    "stock": 0,
+    "colors": [
+      {
+        "key": "red-black",
+        "name": "Red / Black",
+        "hex": "#D90429",
+        "images": [
+          0,
+          7,
+          8
+        ]
+      },
+      {
+        "key": "blue-red",
+        "name": "Blue / Red",
+        "hex": "#1E88E5",
+        "images": [
+          1,
+          7,
+          8
+        ]
+      },
+      {
+        "key": "white-yellow",
+        "name": "White / Yellow",
+        "hex": "#F5E663",
+        "images": [
+          2,
+          7,
+          8
+        ]
+      },
+      {
+        "key": "white-red",
+        "name": "White / Red",
+        "hex": "#E53935",
+        "images": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "key": "white-blue",
+        "name": "White / Blue",
+        "hex": "#3949AB",
+        "images": [
+          4,
+          7,
+          8
+        ]
+      },
+      {
+        "key": "black-gold",
+        "name": "Black / Gold",
+        "hex": "#C9A227",
+        "images": [
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "key": "neon-yellow",
+        "name": "Neon Yellow",
+        "hex": "#D4E157",
+        "images": [
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "details": [
+      7,
+      8
+    ],
+    "badge": "New",
+    "sizeLabel": "Size",
+    "description": "Predator-style goalkeeper gloves with a thick latex palm for strong grip and confident catches. Breathable, sweat-absorbent backhand with textured grip zones keeps hands cool and in control in every save.\n\nSizes 6-11 available (see size chart: measure palm length from wrist crease to middle fingertip). Kids/teens usually size 6-7, adults size 8 and up. 7 colours. Price ৳1,280 per pair.",
+    "ingredients": [
+      "Product: Goalkeeper gloves (pair)",
+      "Palm: Thick latex",
+      "Sizes: 6, 7, 8, 9, 10, 11",
+      "Colours: Red/Black, Blue/Red, White/Yellow, White/Red, White/Blue, Black/Gold, Neon Yellow"
+    ],
+    "benefits": [
+      "Thick latex palm for grip",
+      "Breathable, sweat-absorbent backhand",
+      "Textured grip zones for ball control",
+      "Sizes 6-11, 7 colours"
+    ],
+    "howToUse": [
+      "Check the size chart and measure your palm before ordering.",
+      "Rinse palm with water before first use for best grip.",
+      "Air dry away from direct sunlight."
+    ],
+    "published": true,
+    "sort": 30,
+    "images": [
+      {
+        "src": "/products/predator-gloves-red-black.svg",
+        "thumb": "/products/predator-gloves-red-black.svg"
+      },
+      {
+        "src": "/products/predator-gloves-blue-red.svg",
+        "thumb": "/products/predator-gloves-blue-red.svg"
+      },
+      {
+        "src": "/products/predator-gloves-white-yellow.svg",
+        "thumb": "/products/predator-gloves-white-yellow.svg"
+      },
+      {
+        "src": "/products/predator-gloves-white-red.svg",
+        "thumb": "/products/predator-gloves-white-red.svg"
+      },
+      {
+        "src": "/products/predator-gloves-white-blue.svg",
+        "thumb": "/products/predator-gloves-white-blue.svg"
+      },
+      {
+        "src": "/products/predator-gloves-black-gold.svg",
+        "thumb": "/products/predator-gloves-black-gold.svg"
+      },
+      {
+        "src": "/products/predator-gloves-neon-yellow.svg",
+        "thumb": "/products/predator-gloves-neon-yellow.svg"
+      },
+      {
+        "src": "/products/predator-gloves-colours.svg",
+        "thumb": "/products/predator-gloves-colours.svg"
+      },
+      {
+        "src": "/products/predator-gloves-size-chart.svg",
+        "thumb": "/products/predator-gloves-size-chart.svg"
+      }
+    ],
+    "variations": [
+      {
+        "id": "red-black-6",
+        "label": "Red / Black, Size 6",
+        "color": "red-black",
+        "size": "6",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "red-black-7",
+        "label": "Red / Black, Size 7",
+        "color": "red-black",
+        "size": "7",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "red-black-8",
+        "label": "Red / Black, Size 8",
+        "color": "red-black",
+        "size": "8",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "red-black-9",
+        "label": "Red / Black, Size 9",
+        "color": "red-black",
+        "size": "9",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "red-black-10",
+        "label": "Red / Black, Size 10",
+        "color": "red-black",
+        "size": "10",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "red-black-11",
+        "label": "Red / Black, Size 11",
+        "color": "red-black",
+        "size": "11",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "blue-red-6",
+        "label": "Blue / Red, Size 6",
+        "color": "blue-red",
+        "size": "6",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "blue-red-7",
+        "label": "Blue / Red, Size 7",
+        "color": "blue-red",
+        "size": "7",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "blue-red-8",
+        "label": "Blue / Red, Size 8",
+        "color": "blue-red",
+        "size": "8",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "blue-red-9",
+        "label": "Blue / Red, Size 9",
+        "color": "blue-red",
+        "size": "9",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "blue-red-10",
+        "label": "Blue / Red, Size 10",
+        "color": "blue-red",
+        "size": "10",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "blue-red-11",
+        "label": "Blue / Red, Size 11",
+        "color": "blue-red",
+        "size": "11",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-yellow-6",
+        "label": "White / Yellow, Size 6",
+        "color": "white-yellow",
+        "size": "6",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-yellow-7",
+        "label": "White / Yellow, Size 7",
+        "color": "white-yellow",
+        "size": "7",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-yellow-8",
+        "label": "White / Yellow, Size 8",
+        "color": "white-yellow",
+        "size": "8",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-yellow-9",
+        "label": "White / Yellow, Size 9",
+        "color": "white-yellow",
+        "size": "9",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-yellow-10",
+        "label": "White / Yellow, Size 10",
+        "color": "white-yellow",
+        "size": "10",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-yellow-11",
+        "label": "White / Yellow, Size 11",
+        "color": "white-yellow",
+        "size": "11",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-red-6",
+        "label": "White / Red, Size 6",
+        "color": "white-red",
+        "size": "6",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-red-7",
+        "label": "White / Red, Size 7",
+        "color": "white-red",
+        "size": "7",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-red-8",
+        "label": "White / Red, Size 8",
+        "color": "white-red",
+        "size": "8",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-red-9",
+        "label": "White / Red, Size 9",
+        "color": "white-red",
+        "size": "9",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-red-10",
+        "label": "White / Red, Size 10",
+        "color": "white-red",
+        "size": "10",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-red-11",
+        "label": "White / Red, Size 11",
+        "color": "white-red",
+        "size": "11",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-blue-6",
+        "label": "White / Blue, Size 6",
+        "color": "white-blue",
+        "size": "6",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-blue-7",
+        "label": "White / Blue, Size 7",
+        "color": "white-blue",
+        "size": "7",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-blue-8",
+        "label": "White / Blue, Size 8",
+        "color": "white-blue",
+        "size": "8",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-blue-9",
+        "label": "White / Blue, Size 9",
+        "color": "white-blue",
+        "size": "9",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-blue-10",
+        "label": "White / Blue, Size 10",
+        "color": "white-blue",
+        "size": "10",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "white-blue-11",
+        "label": "White / Blue, Size 11",
+        "color": "white-blue",
+        "size": "11",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "black-gold-6",
+        "label": "Black / Gold, Size 6",
+        "color": "black-gold",
+        "size": "6",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "black-gold-7",
+        "label": "Black / Gold, Size 7",
+        "color": "black-gold",
+        "size": "7",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "black-gold-8",
+        "label": "Black / Gold, Size 8",
+        "color": "black-gold",
+        "size": "8",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "black-gold-9",
+        "label": "Black / Gold, Size 9",
+        "color": "black-gold",
+        "size": "9",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "black-gold-10",
+        "label": "Black / Gold, Size 10",
+        "color": "black-gold",
+        "size": "10",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "black-gold-11",
+        "label": "Black / Gold, Size 11",
+        "color": "black-gold",
+        "size": "11",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-6",
+        "label": "Neon Yellow, Size 6",
+        "color": "neon-yellow",
+        "size": "6",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-7",
+        "label": "Neon Yellow, Size 7",
+        "color": "neon-yellow",
+        "size": "7",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-8",
+        "label": "Neon Yellow, Size 8",
+        "color": "neon-yellow",
+        "size": "8",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-9",
+        "label": "Neon Yellow, Size 9",
+        "color": "neon-yellow",
+        "size": "9",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-10",
+        "label": "Neon Yellow, Size 10",
+        "color": "neon-yellow",
+        "size": "10",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-11",
+        "label": "Neon Yellow, Size 11",
+        "color": "neon-yellow",
+        "size": "11",
+        "price": 1280,
+        "regularPrice": 1280,
+        "stock": 5
+      }
+    ]
   }
 ]
