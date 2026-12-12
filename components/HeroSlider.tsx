@@ -15,14 +15,14 @@ const slides: Slide[] = [
     cta: "Shop boots", href: categoryHref("boots"),
   },
   {
-    key: "badminton", img: "/products/alre-badminton-racket-black-white-pair.svg", pos: "50% 45%", motion: "b",
+    key: "badminton", img: "/products/alre-badminton-racket-black-white-pair.jpg", pos: "50% 45%", motion: "b",
     kicker: "New: Badminton",
     lines: ["Smash", "harder."],
     text: "ALRE carbon racket in black or white. Single ৳1,380, pair ৳2,290. Cash on delivery.",
     cta: "Shop racket", href: "/products/alre-badminton-racket/",
   },
   {
-    key: "gloves", img: "/products/goalkeeper-gloves-colours.svg", pos: "50% 45%", motion: "c",
+    key: "gloves", img: "/products/goalkeeper-gloves-colours.jpg", pos: "50% 45%", motion: "c",
     kicker: "Goalkeeper gear",
     lines: ["Safe hands.", "Every save."],
     text: "Goalkeeper gloves in 4 colours, sizes 5 to 10, from ৳1,090. Pay when it arrives.",

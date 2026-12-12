@@ -10,6 +10,10 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
+// Product images are served as JPG (converted from SVG wrappers at build
+// time); never emit .svg URLs in schema/OG where Google expects raster.
+const raster = (src: string) => src.replace(/\.svg$/i, ".jpg");
+
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n)) + "…");
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -31,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${p.name} | 247BD`,
       description,
       url: `/products/${p.slug}/`,
-      images: p.images?.slice(0, 1).map((i) => ({ url: absUrl(i.src), width: 1000, height: 1000, alt: p.name })),
+      images: p.images?.slice(0, 1).map((i) => ({ url: absUrl(raster(i.src)), width: 1000, height: 1000, alt: p.name })),
     },
   };
 }
@@ -53,7 +57,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       "@type": "Product",
       name: p.name,
       description: (p.description ?? "").replace(/\s+/g, " ").slice(0, 5000),
-      image: p.images?.map((i) => absUrl(i.src)),
+      image: p.images?.map((i) => absUrl(raster(i.src))),
       sku: p.id,
       brand: { "@type": "Brand", name: p.brand ?? "247BD" },
       category: category?.name,
