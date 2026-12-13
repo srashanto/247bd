@@ -11799,5 +11799,231 @@
     "stock": 5
    }
   ]
+ },
+ {
+  "id": "compression-ankle-support-socks",
+  "slug": "compression-ankle-support-socks",
+  "name": "Compression Ankle Support Socks",
+  "title": "Compression Ankle Support Socks – Open-Toe, Sizes S-M, 5 Colours",
+  "brand": "247BD",
+  "gender": "unisex",
+  "category": "accessories",
+  "price": 240,
+  "regularPrice": 240,
+  "stock": 0,
+  "colors": [
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#9CA3AF",
+    "images": [
+     1,
+     0,
+     6,
+     8
+    ]
+   },
+   {
+    "key": "purple",
+    "name": "Purple",
+    "hex": "#7C3AED",
+    "images": [
+     2,
+     0,
+     6,
+     8
+    ]
+   },
+   {
+    "key": "light-blue",
+    "name": "Light Blue",
+    "hex": "#7DD3FC",
+    "images": [
+     3,
+     0,
+     6,
+     8
+    ]
+   },
+   {
+    "key": "white",
+    "name": "White",
+    "hex": "#F8FAFC",
+    "images": [
+     4,
+     0,
+     6,
+     8
+    ]
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#111111",
+    "images": [
+     5,
+     0,
+     6,
+     8
+    ]
+   }
+  ],
+  "details": [
+   6,
+   7,
+   8
+  ],
+  "badge": "New",
+  "sizeLabel": "Size",
+  "description": "Compression ankle support socks with an open-toe design for firm, breathable support during running, football, gym and daily training. The knitted compression fit helps stabilise the ankle and arch while keeping your toes free and comfortable.\n\nSizes: S (Small), M (Medium). 5 colours: Grey, Purple, Light Blue, White, Black. Price ৳240 per pair.",
+  "ingredients": [
+   "Product: Compression ankle support socks (1 pair)",
+   "Design: Open-toe",
+   "Sizes: S, M",
+   "Colours: Grey, Purple, Light Blue, White, Black"
+  ],
+  "benefits": [
+   "Compression support for ankle and arch",
+   "Open-toe, breathable knit",
+   "Helps stability during sport",
+   "For running, football, gym"
+  ],
+  "howToUse": [
+   "Choose size S or M.",
+   "Slip the sock on so the heel sits in place.",
+   "Wear as a pair for training or daily support."
+  ],
+  "published": true,
+  "sort": 32,
+  "images": [
+   {
+    "src": "/products/compression-ankle-socks-colours.jpg",
+    "thumb": "/products/compression-ankle-socks-colours.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-grey.jpg",
+    "thumb": "/products/compression-ankle-socks-grey.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-purple.jpg",
+    "thumb": "/products/compression-ankle-socks-purple.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-light-blue.jpg",
+    "thumb": "/products/compression-ankle-socks-light-blue.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-white.jpg",
+    "thumb": "/products/compression-ankle-socks-white.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-black.jpg",
+    "thumb": "/products/compression-ankle-socks-black.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-running.jpg",
+    "thumb": "/products/compression-ankle-socks-running.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-sports.jpg",
+    "thumb": "/products/compression-ankle-socks-sports.jpg"
+   },
+   {
+    "src": "/products/compression-ankle-socks-jumping.jpg",
+    "thumb": "/products/compression-ankle-socks-jumping.jpg"
+   }
+  ],
+  "variations": [
+   {
+    "id": "grey-s",
+    "label": "Grey, S",
+    "color": "grey",
+    "size": "S",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "grey-m",
+    "label": "Grey, M",
+    "color": "grey",
+    "size": "M",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "purple-s",
+    "label": "Purple, S",
+    "color": "purple",
+    "size": "S",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "purple-m",
+    "label": "Purple, M",
+    "color": "purple",
+    "size": "M",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "light-blue-s",
+    "label": "Light Blue, S",
+    "color": "light-blue",
+    "size": "S",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "light-blue-m",
+    "label": "Light Blue, M",
+    "color": "light-blue",
+    "size": "M",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "white-s",
+    "label": "White, S",
+    "color": "white",
+    "size": "S",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "white-m",
+    "label": "White, M",
+    "color": "white",
+    "size": "M",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "black-s",
+    "label": "Black, S",
+    "color": "black",
+    "size": "S",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   },
+   {
+    "id": "black-m",
+    "label": "Black, M",
+    "color": "black",
+    "size": "M",
+    "price": 240,
+    "regularPrice": 240,
+    "stock": 5
+   }
+  ]
  }
 ]
