@@ -12025,5 +12025,559 @@
     "stock": 5
    }
   ]
+ },
+ {
+  "id": "double-star-boots",
+  "slug": "double-star-high-ankle-football-boots",
+  "name": "Double Star High-Ankle Football Boots",
+  "title": "Double Star High-Ankle Football Boots – Sock-Style Collar, Long Studs, 7 Colours",
+  "brand": "Double Star",
+  "gender": "unisex",
+  "category": "boots",
+  "price": 2998,
+  "regularPrice": 2998,
+  "stock": 0,
+  "colors": [
+   {
+    "key": "pink",
+    "name": "Pink",
+    "hex": "#F27BA7",
+    "images": [
+     0,
+     8
+    ]
+   },
+   {
+    "key": "mint",
+    "name": "Mint / Light Blue",
+    "hex": "#7DD3D8",
+    "images": [
+     1,
+     7
+    ]
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#111111",
+    "images": [
+     2
+    ]
+   },
+   {
+    "key": "orange",
+    "name": "Orange",
+    "hex": "#FF7A1A",
+    "images": [
+     3
+    ]
+   },
+   {
+    "key": "neon-green",
+    "name": "Neon Green",
+    "hex": "#7ED321",
+    "images": [
+     4
+    ]
+   },
+   {
+    "key": "gold",
+    "name": "Gold",
+    "hex": "#D9A441",
+    "images": [
+     5
+    ]
+   },
+   {
+    "key": "white-pink",
+    "name": "White / Pink",
+    "hex": "#F5E6EC",
+    "images": [
+     6
+    ]
+   }
+  ],
+  "details": [
+   9
+  ],
+  "badge": "New",
+  "sizeLabel": null,
+  "description": "Double Star high-ankle football boots with a sock-style knit collar that wraps the ankle, a textured upper for a clean touch on the ball, and long studs for grip on grass.\n\nAvailable in Pink, Mint / Light Blue, Black, Orange, Neon Green, Gold and White / Pink, in sizes EU 39 to 45 (foot length 245–290 mm). See the size guide in the gallery — smaller sizes EU 27–38 are available on request.",
+  "ingredients": [
+   "Product: Football boots (1 pair)",
+   "Brand: Double Star (双星)",
+   "Upper: Textured synthetic with high-ankle sock-style knit collar",
+   "Sole: Long studs (FG) for natural and artificial grass",
+   "Sizes: EU 39–45 (foot length 245–290 mm)",
+   "Colours: Pink, Mint / Light Blue, Black, Orange, Neon Green, Gold, White / Pink"
+  ],
+  "benefits": [
+   "High-ankle sock fit locks the ankle in",
+   "Long studs grip for quick stops and turns",
+   "Textured upper for better ball control",
+   "7 colours, sizes EU 39–45"
+  ],
+  "howToUse": [
+   "Pick your EU size from your foot length using the size guide. If you are between sizes, go one size up.",
+   "Long studs are made for grass — best for experienced players on natural or artificial grass.",
+   "Wipe off mud after every session and let the boots air dry away from direct heat."
+  ],
+  "published": true,
+  "sort": 33,
+  "images": [
+   "/products/ds-pink-studio.jpg",
+   "/products/ds-mint-studio.jpg",
+   "/products/ds-black-studio.jpg",
+   "/products/ds-orange-field.jpg",
+   "/products/ds-neon-green-field.jpg",
+   "/products/ds-gold-field.jpg",
+   "/products/ds-white-pink-field.jpg",
+   "/products/ds-mint-field.jpg",
+   "/products/ds-pink-field.jpg",
+   "/products/ds-size-guide.jpg"
+  ],
+  "variations": [
+   {
+    "id": "pink-39",
+    "label": "Pink, EU 39",
+    "color": "pink",
+    "size": "39",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "pink-40",
+    "label": "Pink, EU 40",
+    "color": "pink",
+    "size": "40",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "pink-41",
+    "label": "Pink, EU 41",
+    "color": "pink",
+    "size": "41",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "pink-42",
+    "label": "Pink, EU 42",
+    "color": "pink",
+    "size": "42",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "pink-43",
+    "label": "Pink, EU 43",
+    "color": "pink",
+    "size": "43",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "pink-44",
+    "label": "Pink, EU 44",
+    "color": "pink",
+    "size": "44",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "pink-45",
+    "label": "Pink, EU 45",
+    "color": "pink",
+    "size": "45",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "mint-39",
+    "label": "Mint / Light Blue, EU 39",
+    "color": "mint",
+    "size": "39",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "mint-40",
+    "label": "Mint / Light Blue, EU 40",
+    "color": "mint",
+    "size": "40",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "mint-41",
+    "label": "Mint / Light Blue, EU 41",
+    "color": "mint",
+    "size": "41",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "mint-42",
+    "label": "Mint / Light Blue, EU 42",
+    "color": "mint",
+    "size": "42",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "mint-43",
+    "label": "Mint / Light Blue, EU 43",
+    "color": "mint",
+    "size": "43",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "mint-44",
+    "label": "Mint / Light Blue, EU 44",
+    "color": "mint",
+    "size": "44",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "mint-45",
+    "label": "Mint / Light Blue, EU 45",
+    "color": "mint",
+    "size": "45",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "black-39",
+    "label": "Black, EU 39",
+    "color": "black",
+    "size": "39",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "black-40",
+    "label": "Black, EU 40",
+    "color": "black",
+    "size": "40",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "black-41",
+    "label": "Black, EU 41",
+    "color": "black",
+    "size": "41",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "black-42",
+    "label": "Black, EU 42",
+    "color": "black",
+    "size": "42",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "black-43",
+    "label": "Black, EU 43",
+    "color": "black",
+    "size": "43",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "black-44",
+    "label": "Black, EU 44",
+    "color": "black",
+    "size": "44",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "black-45",
+    "label": "Black, EU 45",
+    "color": "black",
+    "size": "45",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "orange-39",
+    "label": "Orange, EU 39",
+    "color": "orange",
+    "size": "39",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "orange-40",
+    "label": "Orange, EU 40",
+    "color": "orange",
+    "size": "40",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "orange-41",
+    "label": "Orange, EU 41",
+    "color": "orange",
+    "size": "41",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "orange-42",
+    "label": "Orange, EU 42",
+    "color": "orange",
+    "size": "42",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "orange-43",
+    "label": "Orange, EU 43",
+    "color": "orange",
+    "size": "43",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "orange-44",
+    "label": "Orange, EU 44",
+    "color": "orange",
+    "size": "44",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "orange-45",
+    "label": "Orange, EU 45",
+    "color": "orange",
+    "size": "45",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "neon-green-39",
+    "label": "Neon Green, EU 39",
+    "color": "neon-green",
+    "size": "39",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "neon-green-40",
+    "label": "Neon Green, EU 40",
+    "color": "neon-green",
+    "size": "40",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "neon-green-41",
+    "label": "Neon Green, EU 41",
+    "color": "neon-green",
+    "size": "41",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "neon-green-42",
+    "label": "Neon Green, EU 42",
+    "color": "neon-green",
+    "size": "42",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "neon-green-43",
+    "label": "Neon Green, EU 43",
+    "color": "neon-green",
+    "size": "43",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "neon-green-44",
+    "label": "Neon Green, EU 44",
+    "color": "neon-green",
+    "size": "44",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "neon-green-45",
+    "label": "Neon Green, EU 45",
+    "color": "neon-green",
+    "size": "45",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "gold-39",
+    "label": "Gold, EU 39",
+    "color": "gold",
+    "size": "39",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "gold-40",
+    "label": "Gold, EU 40",
+    "color": "gold",
+    "size": "40",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "gold-41",
+    "label": "Gold, EU 41",
+    "color": "gold",
+    "size": "41",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "gold-42",
+    "label": "Gold, EU 42",
+    "color": "gold",
+    "size": "42",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "gold-43",
+    "label": "Gold, EU 43",
+    "color": "gold",
+    "size": "43",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "gold-44",
+    "label": "Gold, EU 44",
+    "color": "gold",
+    "size": "44",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "gold-45",
+    "label": "Gold, EU 45",
+    "color": "gold",
+    "size": "45",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "white-pink-39",
+    "label": "White / Pink, EU 39",
+    "color": "white-pink",
+    "size": "39",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "white-pink-40",
+    "label": "White / Pink, EU 40",
+    "color": "white-pink",
+    "size": "40",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "white-pink-41",
+    "label": "White / Pink, EU 41",
+    "color": "white-pink",
+    "size": "41",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "white-pink-42",
+    "label": "White / Pink, EU 42",
+    "color": "white-pink",
+    "size": "42",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "white-pink-43",
+    "label": "White / Pink, EU 43",
+    "color": "white-pink",
+    "size": "43",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "white-pink-44",
+    "label": "White / Pink, EU 44",
+    "color": "white-pink",
+    "size": "44",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   },
+   {
+    "id": "white-pink-45",
+    "label": "White / Pink, EU 45",
+    "color": "white-pink",
+    "size": "45",
+    "price": 2998,
+    "regularPrice": 2998,
+    "stock": 5
+   }
+  ]
  }
 ]
