@@ -21,7 +21,10 @@ jobs:
         env:
           NODE_ENV: production
       - name: Build and measure memory
-        run: /usr/bin/time -v npm run build 2>&1 | tee build.log; grep -E "Maximum resident|Exit status" build.log
+        run: |
+          set -o pipefail
+          /usr/bin/time -v npm run build 2>&1 | tee build.log
+          grep -E "Maximum resident|Exit status" build.log
         env:
           NODE_ENV: production
       - name: Build with a 1 GB memory cap
