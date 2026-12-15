@@ -12125,16 +12125,46 @@
   "published": true,
   "sort": 33,
   "images": [
-   "/products/ds-pink-studio.jpg",
-   "/products/ds-mint-studio.jpg",
-   "/products/ds-black-studio.jpg",
-   "/products/ds-orange-field.jpg",
-   "/products/ds-neon-green-field.jpg",
-   "/products/ds-gold-field.jpg",
-   "/products/ds-white-pink-field.jpg",
-   "/products/ds-mint-field.jpg",
-   "/products/ds-pink-field.jpg",
-   "/products/ds-size-guide.jpg"
+   {
+    "src": "/products/ds-pink-studio.jpg",
+    "thumb": "/products/ds-pink-studio.jpg"
+   },
+   {
+    "src": "/products/ds-mint-studio.jpg",
+    "thumb": "/products/ds-mint-studio.jpg"
+   },
+   {
+    "src": "/products/ds-black-studio.jpg",
+    "thumb": "/products/ds-black-studio.jpg"
+   },
+   {
+    "src": "/products/ds-orange-field.jpg",
+    "thumb": "/products/ds-orange-field.jpg"
+   },
+   {
+    "src": "/products/ds-neon-green-field.jpg",
+    "thumb": "/products/ds-neon-green-field.jpg"
+   },
+   {
+    "src": "/products/ds-gold-field.jpg",
+    "thumb": "/products/ds-gold-field.jpg"
+   },
+   {
+    "src": "/products/ds-white-pink-field.jpg",
+    "thumb": "/products/ds-white-pink-field.jpg"
+   },
+   {
+    "src": "/products/ds-mint-field.jpg",
+    "thumb": "/products/ds-mint-field.jpg"
+   },
+   {
+    "src": "/products/ds-pink-field.jpg",
+    "thumb": "/products/ds-pink-field.jpg"
+   },
+   {
+    "src": "/products/ds-size-guide.jpg",
+    "thumb": "/products/ds-size-guide.jpg"
+   }
   ],
   "variations": [
    {
