@@ -15,11 +15,11 @@ const slides: Slide[] = [
     cta: "Shop boots", href: categoryHref("boots"),
   },
   {
-    key: "badminton", img: "/products/alre-badminton-racket-black-white-pair.jpg", pos: "50% 45%", motion: "b",
-    kicker: "New: Badminton",
-    lines: ["Smash", "harder."],
-    text: "ALRE carbon racket in black or white. Single ৳1,380, pair ৳2,290. Cash on delivery.",
-    cta: "Shop racket", href: "/products/alre-badminton-racket/",
+    key: "footballs", img: "/banner/dribble.jpg", pos: "50% 50%", motion: "b",
+    kicker: "Match footballs",
+    lines: ["Dribble", "past everyone."],
+    text: "World Cup style match balls, Size 5, from ৳1,170. Cash on delivery all over Bangladesh.",
+    cta: "Shop footballs", href: categoryHref("footballs"),
   },
   {
     key: "gloves", img: "/products/goalkeeper-gloves-colours.jpg", pos: "50% 45%", motion: "c",
@@ -83,8 +83,14 @@ export default function HeroSlider() {
     return () => clearTimeout(t);
   }, [at, paused]);
 
+  // Hover-pause only for fine pointers (mouse): on touch screens a tap can
+  // fire mouseenter with no mouseleave, freezing rotation.
+  const finePointer = () => typeof window !== "undefined" && window.matchMedia("(pointer: fine)").matches;
+  const onEnter = () => { if (finePointer()) setPaused(true); };
+  const onLeave = () => { if (finePointer()) setPaused(false); };
+
   return (
-    <section className="pp-ban" aria-roledescription="carousel" aria-label="Featured" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+    <section className="pp-ban" aria-roledescription="carousel" aria-label="Featured" onMouseEnter={onEnter} onMouseLeave={onLeave}>
       {slides.map((s, i) => (
         <div key={s.key} className={`pp-ban__slide pp-ban__slide--${s.motion} ${i === at ? "is-on" : ""}`} aria-hidden={i !== at}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
