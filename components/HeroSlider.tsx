@@ -79,7 +79,7 @@ export default function HeroSlider() {
 
   useEffect(() => {
     if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const t = setTimeout(() => setAt((n) => (n + 1) % slides.length), 9000);
+    const t = setTimeout(() => setAt((n) => (n + 1) % slides.length), 5000);
     return () => clearTimeout(t);
   }, [at, paused]);
 

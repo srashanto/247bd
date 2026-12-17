@@ -305,7 +305,7 @@ input, select, textarea {
 .pp-ban__dots { position: absolute; left: 0; right: 0; bottom: 20px; z-index: 2; display: flex; justify-content: center; gap: 8px; }
 .pp-ban__dots button { position: relative; overflow: hidden; width: 44px; height: 6px; background: rgba(255, 255, 255, .35); transform: skewX(-20deg); }
 .pp-ban__dots button[aria-current="true"] { background: rgba(255, 255, 255, .35); }
-.pp-ban__prog { position: absolute; inset: 0; background: var(--color-punk); transform-origin: left; animation: pp-prog 9s linear forwards; }
+.pp-ban__prog { position: absolute; inset: 0; background: var(--color-punk); transform-origin: left; animation: pp-prog 5s linear forwards; }
 @keyframes pp-prog { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) {
   .pp-ban__slide.is-on > img, .pp-ban__slide.is-on .pp-slide__btns, .pp-ban__slide.is-on .pp-ban__streaks, .pp-ban__prog { animation: none; }
