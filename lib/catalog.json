@@ -13142,5 +13142,322 @@
         "stock": 5
       }
     ]
+  },
+  {
+    "id": "messi-football-shin-guards",
+    "slug": "messi-football-shin-guards",
+    "name": "Messi Football Shin Guards",
+    "title": "Messi Football Shin Guards – Lightweight, Sizes S-M, 9 Colours",
+    "brand": "247BD",
+    "gender": "unisex",
+    "category": "accessories",
+    "price": 480,
+    "regularPrice": 480,
+    "stock": 0,
+    "colors": [
+      {
+        "key": "green",
+        "name": "Green",
+        "hex": "#22C55E",
+        "images": [
+          0,
+          7
+        ]
+      },
+      {
+        "key": "neon-yellow",
+        "name": "Neon Yellow",
+        "hex": "#CCFF00",
+        "images": [
+          1,
+          7
+        ]
+      },
+      {
+        "key": "light-blue",
+        "name": "Light Blue",
+        "hex": "#7DD3FC",
+        "images": [
+          2,
+          7
+        ]
+      },
+      {
+        "key": "blue",
+        "name": "Blue",
+        "hex": "#1E88E5",
+        "images": [
+          3,
+          7
+        ]
+      },
+      {
+        "key": "red",
+        "name": "Red",
+        "hex": "#E53935",
+        "images": [
+          4,
+          7
+        ]
+      },
+      {
+        "key": "white",
+        "name": "White",
+        "hex": "#F8FAFC",
+        "images": [
+          5,
+          7
+        ]
+      },
+      {
+        "key": "yellow",
+        "name": "Yellow",
+        "hex": "#FDD835",
+        "images": [
+          6,
+          7
+        ]
+      },
+      {
+        "key": "orange",
+        "name": "Orange",
+        "hex": "#FB8C00",
+        "images": [
+          7
+        ]
+      },
+      {
+        "key": "black",
+        "name": "Black",
+        "hex": "#111111",
+        "images": [
+          7
+        ]
+      }
+    ],
+    "details": [
+      7
+    ],
+    "badge": "New",
+    "sizeLabel": "Size",
+    "description": "Messi football shin guards with the bold black \"M\" Messi-style design — lightweight, with a hard protective shell and a soft foam backing for a comfortable fit. Protection you can trust in training and matches.\n\nSizes: S = 14 × 7 cm, M = 15.5 × 8 cm (see size guide). 9 colours: Green, Neon Yellow, Light Blue, Blue, Red, White, Yellow, Orange, Black (Black and Orange photos coming soon — the size-guide image shows the design). Price ৳480 per pair.",
+    "ingredients": [
+      "Product: Messi football shin guards (pair)",
+      "Shell: Hard protective shell",
+      "Backing: Soft foam padding",
+      "Sizes: S (14 × 7 cm), M (15.5 × 8 cm) — see size guide",
+      "Colours: Green, Neon Yellow, Light Blue, Blue, Red, White, Yellow, Orange, Black"
+    ],
+    "benefits": [
+      "Hard shell protects against kicks and tackles",
+      "Soft foam backing for a comfortable fit",
+      "Lightweight — stays in place during play",
+      "Sizes S–M, 9 colours"
+    ],
+    "howToUse": [
+      "Pick your size from the size guide (S = 14 × 7 cm, M = 15.5 × 8 cm).",
+      "Slip the guards under your socks with the curved side against your shin.",
+      "Wear with football socks or shin-guard sleeves."
+    ],
+    "published": true,
+    "sort": 36,
+    "images": [
+      {
+        "src": "/products/shin-green.jpg",
+        "thumb": "/products/shin-green.jpg"
+      },
+      {
+        "src": "/products/shin-neon-yellow.jpg",
+        "thumb": "/products/shin-neon-yellow.jpg"
+      },
+      {
+        "src": "/products/shin-light-blue.jpg",
+        "thumb": "/products/shin-light-blue.jpg"
+      },
+      {
+        "src": "/products/shin-blue.jpg",
+        "thumb": "/products/shin-blue.jpg"
+      },
+      {
+        "src": "/products/shin-red.jpg",
+        "thumb": "/products/shin-red.jpg"
+      },
+      {
+        "src": "/products/shin-white.jpg",
+        "thumb": "/products/shin-white.jpg"
+      },
+      {
+        "src": "/products/shin-yellow.jpg",
+        "thumb": "/products/shin-yellow.jpg"
+      },
+      {
+        "src": "/products/shin-size-guide.jpg",
+        "thumb": "/products/shin-size-guide.jpg"
+      }
+    ],
+    "variations": [
+      {
+        "id": "green-s",
+        "label": "Green, S",
+        "color": "green",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "green-m",
+        "label": "Green, M",
+        "color": "green",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-s",
+        "label": "Neon Yellow, S",
+        "color": "neon-yellow",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "neon-yellow-m",
+        "label": "Neon Yellow, M",
+        "color": "neon-yellow",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "light-blue-s",
+        "label": "Light Blue, S",
+        "color": "light-blue",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "light-blue-m",
+        "label": "Light Blue, M",
+        "color": "light-blue",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "blue-s",
+        "label": "Blue, S",
+        "color": "blue",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "blue-m",
+        "label": "Blue, M",
+        "color": "blue",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "red-s",
+        "label": "Red, S",
+        "color": "red",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "red-m",
+        "label": "Red, M",
+        "color": "red",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "white-s",
+        "label": "White, S",
+        "color": "white",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "white-m",
+        "label": "White, M",
+        "color": "white",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "yellow-s",
+        "label": "Yellow, S",
+        "color": "yellow",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "yellow-m",
+        "label": "Yellow, M",
+        "color": "yellow",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "orange-s",
+        "label": "Orange, S",
+        "color": "orange",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "orange-m",
+        "label": "Orange, M",
+        "color": "orange",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "black-s",
+        "label": "Black, S",
+        "color": "black",
+        "size": "S",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      },
+      {
+        "id": "black-m",
+        "label": "Black, M",
+        "color": "black",
+        "size": "M",
+        "price": 480,
+        "regularPrice": 480,
+        "stock": 5
+      }
+    ]
   }
 ]
