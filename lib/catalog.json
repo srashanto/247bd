@@ -14068,5 +14068,220 @@
     "stock": 5
    }
   ]
+ },
+ {
+  "id": "qiaonasi-star-football",
+  "slug": "qiaonasi-star-football",
+  "name": "QIAONASI Star Football",
+  "title": "QIAONASI Star Football \u2013 Training & Match Ball, Size 4 & 5, 4 Colours",
+  "brand": "QIAONASI",
+  "gender": "unisex",
+  "category": "footballs",
+  "price": 990,
+  "regularPrice": 990,
+  "stock": 0,
+  "colors": [
+   {
+    "key": "blue",
+    "name": "Blue",
+    "hex": "#1FA8DC",
+    "images": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "key": "purple",
+    "name": "Purple",
+    "hex": "#B678E0",
+    "images": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "key": "pink",
+    "name": "Pink",
+    "hex": "#F27BA7",
+    "images": [
+     1,
+     3,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "key": "mint",
+    "name": "Mint",
+    "hex": "#7DD8D3",
+    "images": [
+     1,
+     2,
+     4,
+     5,
+     9
+    ]
+   }
+  ],
+  "details": [
+   2,
+   3,
+   5
+  ],
+  "badge": "New",
+  "sizeLabel": "Size",
+  "description": "QIAONASI star-pattern football for training, matches and youth competition. Premium PVC outer with high-density nylon yarn and an eco-friendly rubber bladder, machine-stitched for strength. Soft touch with great bounce and control, anti-burst and waterproof \u2014 plays well on any field, rain or shine.\n\nSize 4 (\u09f3990) is for children under 9 \u2014 about 20cm diameter, 350\u2013390g. Size 5 (\u09f31,080) is the standard youth size for ages 10+ \u2014 about 21.5cm diameter, 405\u2013450g. Available in Blue, Purple, Pink and Mint. Free name printing available.",
+  "ingredients": [
+   "Product: QIAONASI star football",
+   "Outer: Premium PVC",
+   "Lining: High-density nylon yarn",
+   "Bladder: Eco-friendly rubber",
+   "Construction: Machine-stitched",
+   "Size 4: ~20cm diameter, 350\u2013390g, 630\u2013650mm circumference (under 9)",
+   "Size 5: ~21.5cm diameter, 405\u2013450g, 670\u2013690mm circumference (ages 10+)",
+   "Colours: Blue, Purple, Pink, Mint",
+   "Extra: Free name printing"
+  ],
+  "benefits": [
+   "Premium PVC outer \u2014 soft touch, easy control",
+   "Anti-burst and waterproof \u2014 any field, any weather",
+   "Machine-stitched with high-density nylon yarn",
+   "Size 4 for under-9s, Size 5 for ages 10+",
+   "Free name printing"
+  ],
+  "howToUse": [
+   "Inflate with a moistened needle until firm but not rock-hard.",
+   "Wipe clean with a damp cloth after play \u2014 the waterproof surface stays clean.",
+   "Store away from direct heat and sunlight."
+  ],
+  "published": true,
+  "sort": 39,
+  "images": [
+   {
+    "src": "/products/qiaonasi-specs.jpg",
+    "thumb": "/products/qiaonasi-specs.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-grass-4.jpg",
+    "thumb": "/products/qiaonasi-grass-4.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-pedestals-3.jpg",
+    "thumb": "/products/qiaonasi-pedestals-3.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-grass-3.jpg",
+    "thumb": "/products/qiaonasi-grass-3.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-rock-3.jpg",
+    "thumb": "/products/qiaonasi-rock-3.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-pedestals-4.jpg",
+    "thumb": "/products/qiaonasi-pedestals-4.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-sizes.jpg",
+    "thumb": "/products/qiaonasi-sizes.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-cutaway.jpg",
+    "thumb": "/products/qiaonasi-cutaway.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-boot.jpg",
+    "thumb": "/products/qiaonasi-boot.jpg"
+   },
+   {
+    "src": "/products/qiaonasi-waterproof.jpg",
+    "thumb": "/products/qiaonasi-waterproof.jpg"
+   }
+  ],
+  "variations": [
+   {
+    "id": "blue-4",
+    "label": "Blue, Size 4",
+    "color": "blue",
+    "size": "4",
+    "price": 990,
+    "regularPrice": null,
+    "stock": 10
+   },
+   {
+    "id": "blue-5",
+    "label": "Blue, Size 5",
+    "color": "blue",
+    "size": "5",
+    "price": 1080,
+    "regularPrice": null,
+    "stock": 10
+   },
+   {
+    "id": "purple-4",
+    "label": "Purple, Size 4",
+    "color": "purple",
+    "size": "4",
+    "price": 990,
+    "regularPrice": null,
+    "stock": 10
+   },
+   {
+    "id": "purple-5",
+    "label": "Purple, Size 5",
+    "color": "purple",
+    "size": "5",
+    "price": 1080,
+    "regularPrice": null,
+    "stock": 10
+   },
+   {
+    "id": "pink-4",
+    "label": "Pink, Size 4",
+    "color": "pink",
+    "size": "4",
+    "price": 990,
+    "regularPrice": null,
+    "stock": 10
+   },
+   {
+    "id": "pink-5",
+    "label": "Pink, Size 5",
+    "color": "pink",
+    "size": "5",
+    "price": 1080,
+    "regularPrice": null,
+    "stock": 10
+   },
+   {
+    "id": "mint-4",
+    "label": "Mint, Size 4",
+    "color": "mint",
+    "size": "4",
+    "price": 990,
+    "regularPrice": null,
+    "stock": 10
+   },
+   {
+    "id": "mint-5",
+    "label": "Mint, Size 5",
+    "color": "mint",
+    "size": "5",
+    "price": 1080,
+    "regularPrice": null,
+    "stock": 10
+   }
+  ]
  }
 ]
