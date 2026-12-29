@@ -14283,5 +14283,168 @@
     "stock": 10
    }
   ]
+ },
+ {
+  "id": "meniscus-knee-support-brace",
+  "slug": "meniscus-knee-support-brace",
+  "name": "Meniscus Knee Support Brace",
+  "title": "Meniscus Knee Support Brace \u2013 28CM Spring Support, Sizes S-XL, Grey",
+  "brand": "247BD",
+  "gender": "unisex",
+  "category": "accessories",
+  "price": 476,
+  "regularPrice": 476,
+  "stock": 0,
+  "colors": [
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#C8C8C8",
+    "images": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "details": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "badge": "New",
+  "sizeLabel": "Size",
+  "description": "Meniscus knee support brace with 28CM spring side supports, an upgraded silicone patella pad and triple anti-slip straps. The springs stabilise the whole leg and help the knee push off, while the silicone pad ring limits patella movement and reduces friction and meniscus damage. Highly elastic 3D-knitted fabric stretches 2\u20133\u00d7 and stays comfortable all day, and the light, thin mesh keeps you cool during football, running, gym and everyday training.\n\nUnisex, Grey. Sizes by weight \u2014 S: 40\u201352.5 kg, M: 55\u201367.5 kg, L: 67.5\u201385 kg, XL: 85\u2013100 kg. Single (1 piece) \u09f3476, Pair (2 pieces \u2014 one for each leg) \u09f3926.",
+  "ingredients": [
+   "Product: Meniscus knee support brace (flagship model)",
+   "Material: 3D knitted fabric, metal spring supports, silicone patella pad",
+   "Colour: Grey",
+   "Sizes: S / M / L / XL (by weight, see description)",
+   "Pack: Single \u09f3476 / Pair \u09f3926"
+  ],
+  "benefits": [
+   "28CM spring supports stabilise the knee and assist movement",
+   "Upgraded silicone patella pad reduces friction and meniscus damage",
+   "Triple anti-slip design stays in place when squatting, walking or sitting",
+   "Highly elastic, never tight \u2014 comfortable all day",
+   "Light, thin, breathable mesh \u2014 stays cool during exercise"
+  ],
+  "howToUse": [
+   "Pick your size by body weight (S 40\u201352.5 kg, M 55\u201367.5 kg, L 67.5\u201385 kg, XL 85\u2013100 kg). If you are between sizes, go one size up.",
+   "Slide the brace on, centre the silicone pad over your kneecap, then fasten the straps until the fit feels snug but comfortable.",
+   "Wear on either leg \u2014 the Pair pack covers left and right."
+  ],
+  "published": true,
+  "sort": 40,
+  "images": [
+   {
+    "src": "/products/meniscus-knee-hero.jpg",
+    "thumb": "/products/meniscus-knee-hero.jpg"
+   },
+   {
+    "src": "/products/meniscus-knee-spring-support.jpg",
+    "thumb": "/products/meniscus-knee-spring-support.jpg"
+   },
+   {
+    "src": "/products/meniscus-knee-silicone-pad.jpg",
+    "thumb": "/products/meniscus-knee-silicone-pad.jpg"
+   },
+   {
+    "src": "/products/meniscus-knee-elastic.jpg",
+    "thumb": "/products/meniscus-knee-elastic.jpg"
+   },
+   {
+    "src": "/products/meniscus-knee-anti-slip.jpg",
+    "thumb": "/products/meniscus-knee-anti-slip.jpg"
+   },
+   {
+    "src": "/products/meniscus-knee-breathable.jpg",
+    "thumb": "/products/meniscus-knee-breathable.jpg"
+   },
+   {
+    "src": "/products/meniscus-knee-product.jpg",
+    "thumb": "/products/meniscus-knee-product.jpg"
+   }
+  ],
+  "variations": [
+   {
+    "id": "grey-s-single",
+    "label": "Grey, S, Single",
+    "color": "grey",
+    "size": "S Single",
+    "price": 476,
+    "regularPrice": 476,
+    "stock": 5
+   },
+   {
+    "id": "grey-s-pair",
+    "label": "Grey, S, Pair",
+    "color": "grey",
+    "size": "S Pair",
+    "price": 926,
+    "regularPrice": 926,
+    "stock": 5
+   },
+   {
+    "id": "grey-m-single",
+    "label": "Grey, M, Single",
+    "color": "grey",
+    "size": "M Single",
+    "price": 476,
+    "regularPrice": 476,
+    "stock": 5
+   },
+   {
+    "id": "grey-m-pair",
+    "label": "Grey, M, Pair",
+    "color": "grey",
+    "size": "M Pair",
+    "price": 926,
+    "regularPrice": 926,
+    "stock": 5
+   },
+   {
+    "id": "grey-l-single",
+    "label": "Grey, L, Single",
+    "color": "grey",
+    "size": "L Single",
+    "price": 476,
+    "regularPrice": 476,
+    "stock": 5
+   },
+   {
+    "id": "grey-l-pair",
+    "label": "Grey, L, Pair",
+    "color": "grey",
+    "size": "L Pair",
+    "price": 926,
+    "regularPrice": 926,
+    "stock": 5
+   },
+   {
+    "id": "grey-xl-single",
+    "label": "Grey, XL, Single",
+    "color": "grey",
+    "size": "XL Single",
+    "price": 476,
+    "regularPrice": 476,
+    "stock": 5
+   },
+   {
+    "id": "grey-xl-pair",
+    "label": "Grey, XL, Pair",
+    "color": "grey",
+    "size": "XL Pair",
+    "price": 926,
+    "regularPrice": 926,
+    "stock": 5
+   }
+  ]
  }
 ]
